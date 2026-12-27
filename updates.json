@@ -1,0 +1,19 @@
+{
+  "addons": {
+    "auto-create-parent-item@rash-zarax.github.io": {
+      "updates": [
+        {
+          "version": "1.0.0",
+          "update_link": "https://github.com/rash-zarax/zotero-auto-create-parent-item/releases/download/v1.0.0/auto-create-parent-item.xpi",
+          "update_hash": "sha256:c8aefbedce0ca784447c6c84d69d3b9af6fd562e18231c49dc348f28cb1aed92",
+          "applications": {
+            "zotero": {
+              "strict_min_version": "9.0",
+              "strict_max_version": "10.*"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,24 @@
+name: Bug report
+description: Something went wrong or a file got the wrong parent item
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: Include the message shown in the progress window, if there was one.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: File type and identifier
+      placeholder: PDF, ISBN 978-0-13-595705-9 on page 4
+  - type: input
+    attributes:
+      label: Zotero and plugin version
+      placeholder: Zotero 10.0.11, plugin 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Debug output
+      description: Optional. In Zotero, use Help → Debug Output Logging. Remove anything private before posting.

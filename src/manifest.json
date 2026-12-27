@@ -1,0 +1,20 @@
+{
+  "manifest_version": 2,
+  "name": "Auto-create Parent Item",
+  "version": "1.0.0",
+  "description": "Creates parent items for PDFs, EPUBs, Markdown files and other e-books from the DOI, ISBN, arXiv ID or PMID they contain.",
+  "author": "rash-zarax",
+  "homepage_url": "https://github.com/rash-zarax/zotero-auto-create-parent-item",
+  "icons": {
+    "48": "icons/logo.svg",
+    "96": "icons/logo.svg"
+  },
+  "applications": {
+    "zotero": {
+      "id": "auto-create-parent-item@rash-zarax.github.io",
+      "update_url": "https://github.com/rash-zarax/zotero-auto-create-parent-item/releases/latest/download/updates.json",
+      "strict_min_version": "9.0",
+      "strict_max_version": "10.*"
+    }
+  }
+}
